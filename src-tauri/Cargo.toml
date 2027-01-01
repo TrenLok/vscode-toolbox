@@ -16,27 +16,27 @@ crate-type = [
 ]
 
 [build-dependencies.tauri-build]
-version = "2.7.4"
+version = "2.8.1"
 features = [ ]
 
 [dependencies]
 tauri-plugin-shell = "2.6.0"
-tauri-plugin-notification = "2.8.0"
+tauri-plugin-notification = "2.8.1"
 tauri-plugin-os = "2.4.0"
-tauri-plugin-fs = { version = "2.7.1", features = ["watch"] }
-tauri-plugin-store = "2.5.0"
-tauri-plugin-dialog = "2.8.4"
-tauri-plugin-log = "2.10.1"
+tauri-plugin-fs = { version = "2.8.0", features = ["watch"] }
+tauri-plugin-store = "2.5.1"
+tauri-plugin-dialog = "2.9.0"
+tauri-plugin-log = "2.10.2"
 tauri-plugin-process = "2.4.0"
-tauri-plugin-opener = "2.7.2"
+tauri-plugin-opener = "2.7.3"
 tauri-plugin-single-instance = "2.5.5"
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 rusqlite = { version = "0.39.0", features = [ "bundled" ] }
-chrono = "0.4.45"
+chrono = "0.4.46"
 log = "^0.4.35"
 
 [dependencies.tauri]
-version = "2.12.5"
+version = "2.13.1"
 features = [
   "macos-private-api",
   "tray-icon",
@@ -45,12 +45,12 @@ features = [
 ]
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = [ "derive" ]
 
 [target.'cfg(target_os = "windows")'.dependencies]
 winreg = "0.56.0"
-windows-version = "0.100.0"
+windows-version = "0.101.0"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSApplication", "NSColor", "NSView", "NSWindow", "objc2-quartz-core"] }
